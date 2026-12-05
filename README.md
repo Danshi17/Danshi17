@@ -35,15 +35,6 @@ Desarrollador de software en Guatemala. La mayor parte de mi trabajo vive en **r
 
 </div>
 
-## Estadísticas
-
-<div align="center">
-
-<img src="./metrics.svg" alt="Métricas de GitHub" width="100%" />
-
-<img src="https://streak-stats.demolab.com?user=Danshi17&theme=tokyonight&hide_border=true" alt="Racha de contribuciones" />
-
-</div>
 
 > Las métricas incluyen repositorios privados y se actualizan automáticamente cada 12 horas.
 
