@@ -11,7 +11,7 @@
 
 ![Seguidores](https://img.shields.io/github/followers/Danshi17?label=Seguidores&style=flat-square&color=3fb950)
 
-<img src="https://raw.githubusercontent.com/Danshi17/Danshi17/main/dev-room.svg?v=3" alt="Cuarto de desarrollo de dStudios" width="100%" />
+<img src="https://raw.githubusercontent.com/Danshi17/Danshi17/main/dev-room.svg?v=4" alt="Cuarto de desarrollo de dStudios" width="100%" />
 
 </div>
 
