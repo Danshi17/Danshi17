@@ -9,9 +9,9 @@
 [![Documentación](https://img.shields.io/badge/Documentaci%C3%B3n-3fb950?style=for-the-badge&logo=readthedocs&logoColor=white)](https://danshi17.github.io/documentacion/)
 [![Apps](https://img.shields.io/badge/Apps-8957e5?style=for-the-badge&logo=linux&logoColor=white)](https://danshi17.github.io/dstudio-apps/)
 
-![Visitas](https://komarev.com/ghpvc/?username=Danshi17&label=Visitas&color=1f6feb&style=flat-square)
 ![Seguidores](https://img.shields.io/github/followers/Danshi17?label=Seguidores&style=flat-square&color=3fb950)
-![Repos públicos](https://img.shields.io/github/search/Danshi17/Danshi17?style=flat-square&label=&query=&color=transparent)
+
+<img src="./dev-room.svg" alt="Cuarto de desarrollo de dStudios" width="100%" />
 
 </div>
 
@@ -39,22 +39,13 @@ Desarrollador de software en Guatemala. La mayor parte de mi trabajo vive en **r
 
 <div align="center">
 
-<a href="https://github.com/Danshi17">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Danshi17&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" alt="Estadísticas de GitHub" />
-</a>
-<a href="https://github.com/Danshi17">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Danshi17&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Lenguajes principales" />
-</a>
+<img src="./metrics.svg" alt="Métricas de GitHub" width="100%" />
 
 <img src="https://streak-stats.demolab.com?user=Danshi17&theme=tokyonight&hide_border=true" alt="Racha de contribuciones" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Danshi17&theme=tokyo-night&hide_border=true&area=true&custom_title=Actividad%20de%20contribuciones" alt="Gráfica de actividad" />
-
-<img src="https://github-profile-trophy.vercel.app/?username=Danshi17&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" alt="Trofeos" />
-
 </div>
 
-> Las métricas públicas no reflejan el volumen real de mi trabajo: la mayoría de mis repositorios son privados.
+> Las métricas incluyen repositorios privados y se actualizan automáticamente cada 12 horas.
 
 ## Arquitectura
 
