@@ -129,23 +129,39 @@
     }
 
     @keyframes idle {
-      0%, 100% { transform: translateY(0); }
-      50% { transform: translateY(-2px); }
+      0%, 100% {
+        transform: translateY(0);
+      }
+      50% {
+        transform: translateY(-2px);
+      }
     }
 
     @keyframes soft-glow {
-      0%, 100% { opacity: 1; }
-      50% { opacity: .82; }
+      0%, 100% {
+        opacity: 1;
+      }
+      50% {
+        opacity: .82;
+      }
     }
 
     @keyframes drift {
-      from { transform: translateX(0); }
-      to { transform: translateX(70px); }
+      from {
+        transform: translateX(0);
+      }
+      to {
+        transform: translateX(70px);
+      }
     }
 
     @keyframes bob {
-      0%, 100% { transform: translateY(0); }
-      50% { transform: translateY(-6px); }
+      0%, 100% {
+        transform: translateY(0);
+      }
+      50% {
+        transform: translateY(-6px);
+      }
     }
 
     @keyframes bub {
@@ -163,23 +179,39 @@
     }
 
     @keyframes sway {
-      from { transform: rotate(-6deg); }
-      to { transform: rotate(6deg); }
+      from {
+        transform: rotate(-6deg);
+      }
+      to {
+        transform: rotate(6deg);
+      }
     }
 
     @keyframes blink {
-      0%, 92%, 100% { transform: scaleY(1); }
-      95% { transform: scaleY(.1); }
+      0%, 92%, 100% {
+        transform: scaleY(1);
+      }
+      95% {
+        transform: scaleY(.1);
+      }
     }
 
     @keyframes type {
-      0% { transform: scaleX(.15); }
-      60%, 100% { transform: scaleX(1); }
+      0% {
+        transform: scaleX(.15);
+      }
+      60%, 100% {
+        transform: scaleX(1);
+      }
     }
 
     @keyframes tap {
-      from { transform: translateY(0); }
-      to { transform: translateY(3px); }
+      from {
+        transform: translateY(0);
+      }
+      to {
+        transform: translateY(3px);
+      }
     }
 
     @keyframes rise {
@@ -197,8 +229,12 @@
     }
 
     @keyframes sip {
-      0%, 60%, 100% { transform: translateY(0); }
-      75%, 85% { transform: translateY(-9px); }
+      0%, 60%, 100% {
+        transform: translateY(0);
+      }
+      75%, 85% {
+        transform: translateY(-9px);
+      }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -288,9 +324,9 @@
         <rect x="340" y="160" width="36" height="4" rx="2" fill="#f0883e" style="animation-delay:1.5s"/>
         <rect x="332" y="170" width="62" height="4" rx="2" style="animation-delay:1.9s"/>
 
-        <rect x="474" y="130" width="40" height="4" rx="2" style="animation-delay:.5s"/>
+        <rect x="474" y="130" width="40" height="4" rx="2" fill="#58a6ff" style="animation-delay:.5s"/>
         <rect x="474" y="140" width="68" height="4" rx="2" fill="#f0883e" style="animation-delay:.9s"/>
-        <rect x="482" y="150" width="50" height="4" rx="2" fill="#58a6ff" style="animation-delay:1.3s"/>
+        <rect x="482" y="150" width="50" height="4" rx="2" style="animation-delay:1.3s"/>
         <rect x="474" y="160" width="60" height="4" rx="2" fill="#d2a8ff" style="animation-delay:1.7s"/>
         <rect x="474" y="170" width="28" height="4" rx="2" style="animation-delay:2.1s"/>
       </g>
@@ -401,17 +437,17 @@
 
       <text x="443" y="107"
         text-anchor="middle"
-        fill="#e8a58e">Equipo de desarrollo</text>
+        fill="#e8a58e">Claude Code · Anthropic</text>
 
       <text x="760" y="35"
         text-anchor="middle"
         fill="#91a4ff"
-        font-size="13">DeepSeek deidad</text>
+        font-size="13">DeepSeek</text>
 
       <text x="760" y="158"
         text-anchor="middle"
         fill="#aeb7c3"
-        font-size="10">Coffe be like</text>
+        font-size="10">Claude Code · Coffee break</text>
 
     </g>
 
@@ -430,11 +466,11 @@
 
       <text x="450" y="287"
         fill="#d0d7de"
-        font-size="11">El mejor equipo</text>
+        font-size="11">Claude Code by Anthropic · DeepSeek AI</text>
 
       <text x="450" y="305"
         fill="#8b949e"
-        font-size="9">Borren villa nueva</text>
+        font-size="9">Unofficial illustration · No affiliation or endorsement</text>
 
     </g>
 
